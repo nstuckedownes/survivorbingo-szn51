@@ -1,0 +1,13 @@
+{
+  "name": "Survivor 51 Bingo",
+  "short_name": "Survivor Bingo",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#241A14",
+  "theme_color": "#241A14",
+  "icons": [
+    { "src": "icons/survivor-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/survivor-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
